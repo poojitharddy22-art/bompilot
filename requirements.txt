@@ -1,0 +1,8 @@
+ollama
+pydantic
+streamlit
+pandas
+fastapi
+uvicorn
+pytest
+httpx

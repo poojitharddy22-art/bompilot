@@ -1,0 +1,24 @@
+{
+  "practice": [
+    {"name": "cart",
+     "text": "ACME Cart Assy rev C  -- pls quote by fri!!\nPN BR-1001 / steel bracket, L-shape ...... 4 ea @ $2.50\nWH-220   caster wheel 3in   qty: 1 doz   3.75 each\nbolt M8x40 zinc (part no. BLT-840)  x 48   $0.12\nHND-07 handle, rubber grip   qty TBD   $6.10\npaint - customer supplied, do not quote\nAX-55 axle rod 12mm, 2 pcs, price on request",
+     "key": {"BR-1001": [4, 2.50], "WH-220": [12, 3.75], "BLT-840": [48, 0.12], "HND-07": [null, 6.10], "AX-55": [2, null]}},
+    {"name": "conveyor",
+     "text": "Conveyor spares - quote 7781\nitem | part | desc | qty | unit $\n1 | RLR-300 | roller 300mm | 24 | 18.00\n2 | BRG-6204 | bearing 6204 2RS | 4 doz | 3.20\n3 | BLT-2M | belt, 2 metre | 1 | 145.00\nfreight not included",
+     "key": {"RLR-300": [24, 18.00], "BRG-6204": [48, 3.20], "BLT-2M": [1, 145.00]}},
+    {"name": "fasteners",
+     "text": "Hi, as discussed on the phone:\n- SCR-416 wood screw #8, 3 boxes of 100, $0.04 each\n- WSH-10 flat washer M10, 1,200 pcs, $1.50 per 100\n- NUT-10 hex nut M10, qty to be confirmed, $0.06 each\nThanks, Dana",
+     "key": {"SCR-416": [300, 0.04], "WSH-10": [1200, 0.015], "NUT-10": [null, 0.06]}},
+    {"name": "panel",
+     "text": "CONTROL PANEL BOM (rev 2 replaces rev 1)\nENC-40 enclosure 400x300 - qty 1 - $88.00\nRLY-24 relay 24V DC - qty 6 - $7.45\nTRM-4 terminal block 4mm - 2 dozen - $0.90 ea\nPWR-5 power supply 24V 5A - qty 1 - call for price\nwiring by others",
+     "key": {"ENC-40": [1, 88.00], "RLY-24": [6, 7.45], "TRM-4": [24, 0.90], "PWR-5": [1, null]}}
+  ],
+  "final": [
+    {"name": "pump",
+     "text": "Pump repair kit, please advise lead time\nSEAL-32 shaft seal 32mm .... 5 pcs @ $14.20\nIMP-90 impeller 90mm .... 2 @ $61.00\nGSK-11 gasket sheet .... 1 doz @ $2.10 each\nORG-20 o-ring 20mm .... 2 packs of 25, $3.00 per 10\nlabour not included",
+     "key": {"SEAL-32": [5, 14.20], "IMP-90": [2, 61.00], "GSK-11": [12, 2.10], "ORG-20": [50, 0.30]}},
+    {"name": "shelving",
+     "text": "shelving order!!!\nUPR-2000 upright 2000mm / need 8 / 22.50\nSHF-900 shelf 900mm / need 20 / 15.75\nCLP-1 shelf clip / need: ask Sam / 0.35\nold part SHF-800 is discontinued, do not order",
+     "key": {"UPR-2000": [8, 22.50], "SHF-900": [20, 15.75], "CLP-1": [null, 0.35]}}
+  ]
+}
